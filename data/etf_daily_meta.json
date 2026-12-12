@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-11T11:52:09.553536+00:00",
+  "updated_utc": "2026-12-12T12:02:25.090919+00:00",
   "tickers_ok": [
     "px_DBC",
     "px_GLD",
@@ -24,10 +24,10 @@
     "px_XLY"
   ],
   "tickers_failed": [],
-  "row_count": 8525,
+  "row_count": 8526,
   "date_range": [
     "1993-01-29",
-    "2026-12-10"
+    "2026-12-11"
   ],
   "source": "yfinance via GitHub Actions",
   "adjustment": "auto_adjust=True (split+dividend adjusted close)"
